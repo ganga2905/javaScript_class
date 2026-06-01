@@ -15,7 +15,6 @@
 // let str1= "single threaded";
 // console.log(str1.includes('g',4));
 
-
 // indexOf
 
 // let newStr="ganga";

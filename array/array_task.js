@@ -1,4 +1,5 @@
 /*// 1.Given the array [1, 2, 4, 5], insert the number 3 between 4 and 5.
+
 let num=[1,2,4,5];
 
 num.splice(3,0,3);
